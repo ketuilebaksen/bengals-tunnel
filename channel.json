@@ -45,15 +45,36 @@
   "tts_engine": "eleven",
   "eleven_voice_id": "S9UjcNYIwfBOtZiDnIQT",
   "palette": {
-    "primary": [251, 79, 20],
-    "secondary": [40, 34, 32],
-    "ink": [14, 10, 9]
+    "primary": [
+      251,
+      79,
+      20
+    ],
+    "secondary": [
+      40,
+      34,
+      32
+    ],
+    "ink": [
+      14,
+      10,
+      9
+    ]
   },
   "hook_cut": 2.8,
   "body_cut": 3.4,
   "photo_zoom": 0.08,
-  "overlay_kinds": ["speech", "lower3", "comic", "chat"],
+  "overlay_kinds": [
+    "speech",
+    "lower3",
+    "comic",
+    "chat"
+  ],
   "overlay_every_sec": 25,
   "bounce": true,
-  "thumb_engine": "none"
+  "thumb_engine": "none",
+  "popups": false,
+  "hook_pages": false,
+  "intro": false,
+  "outro": false
 }
